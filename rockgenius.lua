@@ -155,6 +155,7 @@ local GENRE = {
   {"metal",        80, -30,  90}, {"thrash",     95, -30, 100},
   {"death",        95, -60, 100}, {"black metal",90, -70, 100},
   {"doom",         10, -70,  70}, {"sludge",     20, -60,  80},
+  {"glam rock",    65,  45,  25}, {"new wave",   40,  30, -20},
   {"industrial",   60, -50,  70}, {"nu metal",   70, -30,  80},
   {"metalcore",    85, -40,  90}, {"stoner",     30, -10,  50},
   -- misc
